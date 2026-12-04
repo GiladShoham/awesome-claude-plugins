@@ -1,13 +1,15 @@
 {
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "kling-ai",
-  "version": "1.0.2",
-  "description": "Official Kling AI (Global) plugin and remote OAuth 2.1 MCP connector for 1080p video, image, Motion Control, and Omni-Reference generation",
+  "displayName": "Kling AI",
+  "version": "1.4.0",
+  "description": "Create and edit images, generate videos with Kling 4.0 or Kling 4.0 Flash when available, apply motion control, reuse Elements, and track tasks with Kling AI in Claude.",
   "author": {
-    "name": "KLING AI Pte Ltd",
-    "email": "chenweibiao@kling.ai",
-    "url": "https://kling.ai"
+    "name": "KLING AI Pte Ltd"
   },
-  "homepage": "https://kling.ai/app/mcp/guide",
-  "repository": "https://github.com/klingai-tech/claude-plugin",
-  "license": "MIT"
+  "homepage": "https://kling.ai/",
+  "license": "MIT",
+  "keywords": ["kling", "kling-ai", "claude-code", "image-generation", "video-generation", "mcp"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
 }

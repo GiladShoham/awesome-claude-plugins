@@ -1,3 +1,3 @@
 # Hooks
 
-No automatic lifecycle hooks are enabled by default so credit-bearing MCP calls never run unattended.
+No automatic lifecycle hooks are included in the upstream plugin.

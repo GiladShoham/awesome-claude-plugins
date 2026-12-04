@@ -26,6 +26,10 @@
     {
       "name": "kling-ai",
       "source": "./plugins/kling-ai"
+    },
+    {
+      "name": "kling-ai-cn",
+      "source": "./plugins/kling-ai-cn"
     }
   ]
 }

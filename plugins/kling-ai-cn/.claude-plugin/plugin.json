@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "kling-ai-cn",
+  "displayName": "Kling AI CN",
+  "version": "1.3.3",
+  "description": "Kling AI CN connects Claude to the China service. Generate images from text, edit reference images, or create videos with Kling 4.0 and Kling 4.0 Flash when available to your account. Apply motion control, reuse subjects from your Elements library, and track generation progress in Claude.",
+  "author": {
+    "name": "KLING AI Pte Ltd"
+  },
+  "homepage": "https://klingai.com/app",
+  "license": "MIT",
+  "keywords": [
+    "kling",
+    "kling-ai",
+    "claude-code",
+    "image-generation",
+    "video-generation",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "privacyPolicyUrl": "https://klingai.com/docs/privacy-policy",
+  "termsOfServiceUrl": "https://klingai.com/docs/user-policy",
+  "supportUrl": "https://klingai.com/docs/user-policy",
+  "repository": "https://github.com/klingai-tech/claude-plugin-cn",
+  "documentationUrl": "https://github.com/klingai-tech/claude-plugin-cn#readme"
+}
