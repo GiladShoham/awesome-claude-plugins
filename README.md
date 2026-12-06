@@ -68,6 +68,8 @@ Browse the `plugins/` directory to discover available plugins. Each plugin inclu
 - **Description**: What the plugin does
 - **Author**: Plugin maintainer information
 
+- **SocialMediaScraper research** (`socialmediascraper-research`) v1.1.0 — [20 MIT social-media research workflows](plugins/socialmediascraper-research/README.md), with evidence briefs, creator research and campaign reports. Free installation; live data requires customer authentication and prepaid API balance. [Website](https://socialmediascraper.org/) · [Developer setup](https://socialmediascraper.org/docs/).
+
 ### Example Plugins
 
 - **Calculator Plugin** (`example-calculator`) v1.0.0 - A simple calculator plugin for performing basic arithmetic operations
