@@ -1,0 +1,22 @@
+{
+  "name": "mcpmails",
+  "version": "1.5.0",
+  "description": "Send real physical USPS mail (photo postcards, First-Class letters, Certified Mail + Electronic Return Receipt, MICR checks, bulk CSV, EDDM) and custom-domain email over Streamable HTTP MCP (https://mcpmails.com/mcp) with Stripe or HTTP x402 Base USDC.",
+  "author": {
+    "name": "MCPMails",
+    "url": "https://mcpmails.com"
+  },
+  "homepage": "https://mcpmails.com/physical",
+  "repository": "https://github.com/FlicLabs/mcpmails-mcp",
+  "license": "MIT",
+  "keywords": [
+    "physical-mail",
+    "usps",
+    "certified-mail",
+    "postcards",
+    "eddm",
+    "email",
+    "mcp",
+    "x402"
+  ]
+}
