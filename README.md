@@ -68,6 +68,10 @@ Browse the `plugins/` directory to discover available plugins. Each plugin inclu
 - **Description**: What the plugin does
 - **Author**: Plugin maintainer information
 
+### Research Plugins
+
+- **[SeoByAgents](plugins/seobyagents/README.md)** - OAuth-connected keyword, SERP and AI-visibility research skills with cost previews. Requires an activated account and paid research credits.
+
 ### Example Plugins
 
 - **Calculator Plugin** (`example-calculator`) v1.0.0 - A simple calculator plugin for performing basic arithmetic operations
